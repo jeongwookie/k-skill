@@ -1,0 +1,4 @@
+interface:
+  display_name: "Train Ticket Booking"
+  short_description: "Book and monitor KTX/SRT tickets safely."
+  default_prompt: "Find or monitor Korean train tickets from my rough request, reserve only when authorized, and remind me about payment deadlines."
